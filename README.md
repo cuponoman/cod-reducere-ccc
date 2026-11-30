@@ -33,4 +33,4 @@ Datele sunt returnate ca un array simplu de obiecte, fara apeluri de retea nimic
 
 Pachetul este mentenat de echipa Cuponoman, acolo unde apar periodic si cupoane actualizate.
 
-Mai multe oferte gasesti la [https://cuponoman.ro/magazin/ccc](https://cuponoman.ro/magazin/ccc)...
+Cuvinte cheie: voucher, cupon, cod promotional, [cod reducere Ccc](https://cuponoman.ro/magazin/ccc) - toate disponibile pe [Cuponoman.ro](https://cuponoman.ro)
